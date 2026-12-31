@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Gains from increasing the number of folds in DML2.}\label{tab:s6-gains}
+\small
+\begin{tabular}{ccc@{}c@{}cc@{}c@{}cc}
+\hline
+& \multicolumn{2}{c}{Absolute bias (\% reduction)}
+& \hspace{1em} & \multicolumn{5}{c}{$n\times\mathrm{MSE}$ (reduction in levels)}\\
+\cline{2-3}\cline{5-9}
+& \multicolumn{2}{c}{Both designs}
+& & \multicolumn{2}{c}{$\gamma=-20$}
+& \hspace{1em} & \multicolumn{2}{c}{$\gamma=-150$}\\
+\cline{2-3}\cline{5-6}\cline{8-9}
+Folds & Predicted & Simulated & & Predicted & Simulated & & Predicted & Simulated\\
+\hline
+2 to 5   & 31.34 & 30.59 & & 0.000805 & 0.018561 & & 0.045272 & 0.054134\\
+5 to 10  & \phantom{0}8.99 & \phantom{0}8.71 & & 0.000123 & 0.002024 & & 0.006935 & 0.007519\\
+10 to 30 & \phantom{0}5.56 & \phantom{0}5.38 & & 0.000064 & 0.000944 & & 0.003613 & 0.003824\\
+\hline
+\end{tabular}
+\end{table}

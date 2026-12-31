@@ -1,0 +1,11 @@
+model,fit,constant
+ATT-DID,change (controls),1.08421052631579
+ATT-DID,propensity,3
+LATE,Y given Z=1,3
+LATE,Y given Z=0,3
+LATE,D given Z=1,3
+LATE,D given Z=0,3
+LATE,instrument propensity,0.347368421052632
+PLIVM,joint,3
+PLM,joint gamma=-20,0.347368421052632
+PLM,joint gamma=-150,0.347368421052632

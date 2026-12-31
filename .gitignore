@@ -1,0 +1,11 @@
+/inputs/
+/runs/
+*.asv
+*.m~
+.DS_Store
+Thumbs.db
+/section6_exact_inputs.zip
+.venv/
+__pycache__/
+*.pyc
+*.log
